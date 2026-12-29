@@ -135,3 +135,969 @@ settings.local.*
 
 # Docker overrides
 docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
+
+
+# ==========================================
+# Cross-Modal Object Tracking System
+# Git Ignore Configuration
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# npm and yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Video uploads
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/rgb/
+!backend/data/uploads/thermal/
+backend/data/uploads/rgb/*
+backend/data/uploads/thermal/*
+!backend/data/uploads/rgb/.gitkeep
+!backend/data/uploads/thermal/.gitkeep
+
+# Extracted video frames
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/frames/rgb/*
+backend/data/frames/thermal/*
+
+# Generated tracking outputs
+backend/data/outputs/*
+!backend/data/outputs/.gitkeep
+
+# Sample videos - ignore large media files
+backend/data/samples/*.mp4
+backend/data/samples/*.avi
+backend/data/samples/*.mov
+backend/data/samples/*.mkv
+backend/data/samples/*.webm
+
+# SQLite database files
+backend/db/*.db
+backend/db/*.sqlite
+backend/db/*.sqlite3
+backend/db/*.db-journal
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Generated reports
+*.pdf
+!docs/**/*.pdf
+
+# Local configuration
+config.local.*
+settings.local.*
+
+# Docker overrides
+docker-compose.override.yml
