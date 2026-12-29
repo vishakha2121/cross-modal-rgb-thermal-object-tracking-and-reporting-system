@@ -31984,7 +31984,7 @@ backend/db/*.db-journal
 
 # Model weights and checkpoints
 *.pt
-*.pth
+.pth
 *.onnx
 *.h5
 *.keras
